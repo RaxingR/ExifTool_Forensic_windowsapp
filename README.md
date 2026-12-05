@@ -1,6 +1,3 @@
-<div align="center">
-
-<img src="assets/icons/app.png" width="110" alt="ExifTool Forensic Studio icon">
 
 # EXIFTOOL FORENSIC STUDIO
 
