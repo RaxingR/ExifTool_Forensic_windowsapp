@@ -1,9 +1,0 @@
-__pycache__/
-*.pyc
-.venv/
-build/
-dist/
-*.spec
-logs/*.log*
-database/*.sqlite3
-*.tmp
