@@ -202,7 +202,7 @@ They do not replace testing with a real ExifTool install and the real Qt interfa
 
 ## Special thanks
 
-- **Mainak** **my Malkin**  **wake me up 4 nights**
+- **Mainak** and  **my Malkin**  **wake me up 4 nights**
 
 Thank you for the support, the late nights and the push to finish it.
 
